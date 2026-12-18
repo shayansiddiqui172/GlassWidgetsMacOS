@@ -1,0 +1,6 @@
+// Signing. Put your Apple Developer Team ID in Config/Signing.local.xcconfig (git-ignored):
+//   DEVELOPMENT_TEAM = ABCDE12345
+// (Xcode > Settings > Accounts > your Apple ID > Team; a free Personal Team works.)
+// Leave it unset and build.sh derives it from your Apple Development certificate.
+DEVELOPMENT_TEAM =
+#include? "Signing.local.xcconfig"
